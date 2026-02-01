@@ -1,0 +1,15 @@
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+pillow==10.2.0
+numpy==1.26.3
+opencv-python==4.9.0.80
+torch==2.1.2
+torchvision==0.16.2
+tensorflow==2.15.0
+tensorflow-hub==0.15.0
+aiofiles==23.2.1
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+pydantic==2.5.3
+pydantic-settings==2.1.0
